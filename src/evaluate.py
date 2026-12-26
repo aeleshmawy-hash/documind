@@ -6,8 +6,7 @@ Two kinds of measures:
                MRR: how high is the first correct page ranked? (1 = first, 0.5 = second, ...)
   Answer     - correct: does the answer agree with your reference answer?
                grounded: is everything in the answer supported by the retrieved text?
-               (both judged by Gork, "LLM-as-a-judge")
-
+               (both judged by Gorq, "LLM-as-a-judge")
 """
 
 import csv
@@ -18,7 +17,8 @@ from datetime import datetime
 from pathlib import Path
 
 from ingest import CHUNK_WORDS, CHUNKING, OVERLAP_WORDS, ROOT
-from rag import LLM_MODEL, RETRIEVAL, TOP_K, answer, generate, retrieve
+from rag import LLM_MODEL, TOP_K, answer, generate, retrieve
+from rag import RETRIEVAL_LABEL as RETRIEVAL  # e.g. "hybrid+article+rewrite"
 
 GOLDEN = ROOT / "data" / "eval" / "golden_set.jsonl"
 RESULTS_DIR = ROOT / "eval_results"

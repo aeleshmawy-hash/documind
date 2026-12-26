@@ -3,8 +3,10 @@ This is to find the chunks most relevant to a question (retrieval),
 then ask the LLM to answer using only those chunks (generation).
 
 """
+
 import os
 import re
+from functools import lru_cache
 
 import chromadb
 from dotenv import load_dotenv
@@ -22,6 +24,8 @@ RETRIEVAL = "hybrid+article"
 # "hybrid"         = vector + keyword (BM25) search, merged
 # "hybrid+article" = hybrid, plus: if the question names "Article N", that article goes first
 CANDIDATES = 20        # how many results each search method proposes before merging
+QUERY_REWRITE = True   # also search with an English rewrite of the question (helps Italian questions)
+RETRIEVAL_LABEL = RETRIEVAL + ("+rewrite" if QUERY_REWRITE and RETRIEVAL != "dense" else "")
 
 embedder = SentenceTransformer(EMBED_MODEL)
 collection = chromadb.PersistentClient(path=str(INDEX_DIR)).get_collection(COLLECTION)
@@ -130,18 +134,46 @@ def article_search(question: str, max_hits: int = 2) -> list[str]:
     return hits[:max_hits]
 
 
+REWRITE_PROMPT = """Rewrite the question below as a short English search query for the EU AI Act and the GDPR.
+Use the legal terms these regulations use (for example "controller", "personal data breach", "deployer").
+Keep any article number and the name of the law. Output only the query, nothing else.
+
+Question: {question}"""
+
+
+@lru_cache(maxsize=512)
+def search_queries(question: str) -> tuple[str, ...]:
+    """The question itself, plus an English search query written by the LLM.
+    Keyword search only matches exact words, so an Italian question cannot match the English text
+    without this step. If the rewrite fails, search with the original question only."""
+    if not QUERY_REWRITE:
+        return (question,)
+    try:
+        lines = [l.strip().strip('"') for l in generate(REWRITE_PROMPT.format(question=question)).splitlines()]
+        english = next((l for l in lines if l), "")
+    except Exception:
+        return (question,)
+    if not english or english.lower() == question.lower():
+        return (question,)
+    return (question, english)
+
+
 def retrieve(question: str, k: int = TOP_K) -> list[tuple[str, dict]]:
     if RETRIEVAL == "dense":
         ids = dense_search(question, k)
     else:
-        # Reciprocal Rank Fusion: a chunk ranked high by either method gets a high score
+        queries = search_queries(question)
+        # Reciprocal Rank Fusion: a chunk ranked high by any search (and any query version) scores high
         scores = {}
-        for ranking in (dense_search(question, CANDIDATES), keyword_search(question, CANDIDATES)):
-            for rank, chunk_id in enumerate(ranking, start=1):
-                scores[chunk_id] = scores.get(chunk_id, 0) + 1 / (60 + rank)
+        for q in queries:
+            for ranking in (dense_search(q, CANDIDATES), keyword_search(q, CANDIDATES)):
+                for rank, chunk_id in enumerate(ranking, start=1):
+                    scores[chunk_id] = scores.get(chunk_id, 0) + 1 / (60 + rank)
         ids = sorted(scores, key=scores.get, reverse=True)
         if RETRIEVAL == "hybrid+article":
-            first = article_search(question)
+            first = []
+            for q in queries:
+                first += [i for i in article_search(q) if i not in first]
             ids = first + [i for i in ids if i not in first]
         ids = ids[:k]
     return [BY_ID[i] for i in ids]
