@@ -1,0 +1,165 @@
+question,hit,rr,correct,grounded,reason,retrieved,answer
+What are the main categories of AI practices prohibited by Article 5 of the AI Act?,1,1.0,0,0,Answer omitted key prohibited categories and added unsupported ones.,AI Act (Regulation (EU)_07_2026.pdf p.14; AI Act (Regulation (EU)_07_2026.pdf p.13; AI Act (Regulation (EU)_07_2026.pdf p.12; AI Act (Regulation (EU)_07_2026.pdf p.131; AI Act (Regulation (EU)_07_2026.pdf p.65,"Article 5 of the AI Act prohibits the following main categories of AI practices [AI Act p.13]:
+
+1. **Subliminal or manipulative techniques** – AI that deploys techniques beyond a person’s consciousness or purposefully manipulative or deceptive methods to materially distort the behaviour of a person or group, thereby impairing their ability to make an informed decision and causing or likely causing significant harm [AI Act p.13].
+
+2. **Exploitation of vulnerabilities** – AI that exploits any vulnerability of a natural person or a specific group (e.g., age, disability, social or economic situation) with the objective or effect of materially distorting behaviour and causing significant harm [AI Act p.13].
+
+3. **Generation or manipulation of explicit sexual content without consent** – AI that generates or manipulates realistic images, videos, audio or similar material of an identifiable natural person’s intimate parts or sexual activities without that person’s freely‑given, specific, informed, unambiguous and explicit consent [AI Act p.13].
+
+4. **Generation or manipulation of disallowed content under Directive 2011/93/EU** – AI that generates or manipulates material or performance within the meaning of Article 2, points (c) and (e), of Directive 2011/93/EU, except where a “without‑right” defence applies under national law [AI Act p.13].
+
+These categories cover the principal types of AI practices that are explicitly prohibited by the Regulation."
+What conditions must a high-risk AI system's risk management system satisfy under Article 9?,1,0.5,1,1,Matches the reference answer and all claims are supported by the retrieved text.,AI Act (Regulation (EU)_07_2026.pdf p.20; AI Act (Regulation (EU)_07_2026.pdf p.21; AI Act (Regulation (EU)_07_2026.pdf p.21; AI Act (Regulation (EU)_07_2026.pdf p.28; AI Act (Regulation (EU)_07_2026.pdf p.22,"Under Article 9 a provider of a high‑risk AI system must set up a risk‑management system that:
+
+1. **Is established, implemented, documented and maintained** throughout the entire life cycle of the system.  
+2. **Operates as a continuous, iterative process**, with regular systematic reviews and updates.  
+3. **Consists of four core steps**:  
+   * (a) **Identification and analysis** of all known and reasonably foreseeable risks that the system could pose to health, safety or fundamental rights when used as intended;  
+   * (b) **Estimation and evaluation** of risks that may arise under the intended purpose and under conditions of reasonably foreseeable misuse;  
+   * (c) **Evaluation of additional risks** that could arise, based on data from the post‑market monitoring system referred to in Article 72;  
+   * (d) **Adoption of appropriate and targeted risk‑management measures** designed to address the risks identified in step (a).  
+4. **Limits the scope of considered risks** to those that can reasonably be mitigated or eliminated through the system’s design, development or by providing adequate technical information.
+
+[AI Act p.21]"
+What is the purpose of human oversight under Article 14 of the AI Act?,1,1.0,1,1,matches reference and is supported by the retrieved excerpts,AI Act (Regulation (EU)_07_2026.pdf p.26; AI Act (Regulation (EU)_07_2026.pdf p.135; AI Act (Regulation (EU)_07_2026.pdf p.135; AI Act (Regulation (EU)_07_2026.pdf p.37; AI Act (Regulation (EU)_07_2026.pdf p.133,"Human oversight is intended to **prevent or minimise risks to health, safety or fundamental rights** that may arise when a high‑risk AI system is used in accordance with its intended purpose or under reasonably foreseeable misuse, and to enable natural persons to effectively supervise the system during its operation. [AI Act p.26]"
+"What obligations does Article 15 impose regarding the accuracy, robustness and cybersecurity of high-risk AI systems?",1,1.0,1,1,Matches reference fully,AI Act (Regulation (EU)_07_2026.pdf p.27; AI Act (Regulation (EU)_07_2026.pdf p.28; AI Act (Regulation (EU)_07_2026.pdf p.27; AI Act (Regulation (EU)_07_2026.pdf p.25; AI Act (Regulation (EU)_07_2026.pdf p.35,"Article 15 requires that high‑risk AI systems be built and kept in a state that guarantees:
+
+* **Appropriate accuracy, robustness and cybersecurity** – the system must be designed and developed so that it reaches an appropriate level of accuracy, robustness and cybersecurity, and it must perform consistently at that level throughout its entire life cycle. [AI Act (Regulation (EU)_07_2026.pdf p.27]  
+* **Measurement and declaration of performance** – the Commission must encourage the development of benchmarks and measurement methods, and the achieved levels of accuracy (and related metrics) must be declared in the system’s instructions for use. [AI Act (Regulation (EU)_07_2026.pdf p.27]  
+* **Resilience against errors, faults and inconsistencies** – technical and organisational measures must be taken so the system is as resilient as possible to internal errors, external faults or inconsistencies, including those arising from interaction with people or other systems. Technical redundancy, backup or fail‑safe plans may be used. [AI Act (Regulation (EU)_07_2026.pdf p.28]  
+* **Protection against learning‑related feedback loops** – if the system continues to learn after deployment, it must be designed to eliminate or minimise the risk that biased outputs influence future inputs (feedback loops), and such loops must be mitigated appropriately. [AI Act (Regulation (EU)_07_2026.pdf p.28]  
+* **Cyber‑security resilience** – the system must resist attempts by unauthorised third parties to alter its use, outputs or performance by exploiting vulnerabilities. Technical solutions must address AI‑specific vulnerabilities such as data poisoning, model poisoning, adversarial examples, confidentiality attacks or model flaws. [AI Act (Regulation (EU)_07_2026.pdf p.28]"
+What responsibilities do deployers have when using high-risk AI systems under Article 26?,1,1.0,0,1,Assistant added responsibilities not mentioned in the reference answer,AI Act (Regulation (EU)_07_2026.pdf p.37; AI Act (Regulation (EU)_07_2026.pdf p.38; AI Act (Regulation (EU)_07_2026.pdf p.26; AI Act (Regulation (EU)_07_2026.pdf p.142; AI Act (Regulation (EU)_07_2026.pdf p.37,"Deployers of high‑risk AI systems must comply with the following obligations under Article 26:
+
+1. **Implement technical and organisational measures** that ensure the system is used in line with the provider’s instructions for use.  
+   [AI Act p.37]
+
+2. **Assign competent human oversight** to natural persons who have the necessary training, authority, and support.  
+   [AI Act p.37]
+
+3. **Ensure input data relevance and representation** if the deployer controls the input data, so that it is suitable for the intended purpose of the system.  
+   [AI Act p.37]
+
+4. **Monitor the system’s operation** according to the instructions for use and, when relevant, inform the provider in accordance with Article 72.  
+   [AI Act p.37]
+
+5. **Inform providers or distributors without undue delay** if they reason that the system’s use in accordance with the instructions may create a risk as defined in Article 79(1).  
+   [AI Act p.37]
+
+6. **Maintain automatically generated logs** that are under the deployer’s control for at least six months (or as required by Union or national law), including for financial institutions subject to EU financial‑services law.  
+   [AI Act p.38]
+
+7. **Notify workers and their representatives** (if the deployer is an employer) that a high‑risk AI system will be used in the workplace, following applicable Union and national rules on worker information.  
+   [AI Act p.38]
+
+8. **Comply with registration obligations** under Article 49 if the deployer is a public authority, Union institution, body, office or agency; if the system is not registered in the EU database, they must not use it and must inform the provider or distributor.  
+   [AI Act p.38]
+
+9. **Use the information provided under Article 13** to perform a data‑protection impact assessment under Article 35 of Regulation (EC) 2016/679 (or Article 27 of Directive (EC) 2016/680).  
+   [AI Act p.38]
+
+10. **Obtain authorisation (or otherwise notify) for post‑remote biometric identification** when conducting a targeted search of a suspected or convicted person, within the timeframe set by the Regulation.  
+   [AI Act p.38]
+"
+What information must deployers consider when carrying out a fundamental rights impact assessment under Article 27?,1,1.0,0,1,Answer omitted required elements.,AI Act (Regulation (EU)_07_2026.pdf p.40; AI Act (Regulation (EU)_07_2026.pdf p.39; AI Act (Regulation (EU)_07_2026.pdf p.40; AI Act (Regulation (EU)_07_2026.pdf p.142; AI Act (Regulation (EU)_07_2026.pdf p.108,"Deployers must take into account the following elements when carrying out a fundamental rights impact assessment under Article 27:
+
+1. **A description of the deployer’s processes** in which the high‑risk AI system will be used, aligned with its intended purpose;  
+2. **The period of time and the frequency** with which each high‑risk AI system is intended to be used;  
+3. **The categories of natural persons and groups** likely to be affected by the system’s use in the specific context;  
+4. **The specific risks of harm** that are likely to impact those identified categories, considering the information supplied by the provider under Article 13.
+
+[AI Act (Regulation (EU)_07_2026.pdf p.39)]"
+Which organisations and individuals fall within the territorial and material scope of the AI Act under Article 2?,1,1.0,0,1,Missing key categories of the scope,AI Act (Regulation (EU)_07_2026.pdf p.3; AI Act (Regulation (EU)_07_2026.pdf p.96; AI Act (Regulation (EU)_07_2026.pdf p.65; AI Act (Regulation (EU)_07_2026.pdf p.133; AI Act (Regulation (EU)_07_2026.pdf p.3,"Under Article 2 the AI Act covers both organisations and individuals that are either present in the Union or whose activities affect the Union, as follows:
+
+* **Providers and deployers of AI systems** that have their place of establishment or are located in a third country, **provided that the output produced by the AI system is used in the Union**.  
+* **Importers and distributors of AI systems**.  
+* **Product manufacturers** that place an AI system on the market or put it into service together with their product and under their own name or trademark.  
+* **Authorised representatives of providers** that are not established in the Union.  
+* **Affected persons** that are located in the Union.
+
+These categories together define the territorial and material scope of the AI Act.  
+
+[AI Act (Regulation (EU)_07_2026.pdf p.3]"
+What does the AI Act require providers and deployers to do to promote AI literacy?,1,1.0,1,1,Matches the reference answer and all claims are supported by the retrieved context.,AI Act (Regulation (EU)_07_2026.pdf p.11; AI Act (Regulation (EU)_07_2026.pdf p.10; AI Act (Regulation (EU)_07_2026.pdf p.75; AI Act (Regulation (EU)_07_2026.pdf p.37; AI Act (Regulation (EU)_07_2026.pdf p.59,"The AI Act requires providers and deployers to **take measures that support the development of AI literacy among their staff and any other persons who operate or use the AI systems on their behalf**.  
+These measures must consider the technical knowledge, experience, education and training of those individuals, the context in which the AI system is used, and the particular persons or groups on whom the AI system is deployed.  The obligation does **not** require guaranteeing a specific level of literacy for any individual.  
+
+In addition, the Commission and Member States are required to **support and facilitate these efforts**, for instance by publishing practical examples on the single information platform referenced in Article 62(3)(b) — [AI Act p.11]."
+"Quali requisiti devono rispettare i dati utilizzati per addestrare, validare e testare i sistemi di IA ad alto rischio?",1,1.0,1,1,matches reference and is supported,AI Act (Regulation (EU)_07_2026.pdf p.22; AI Act (Regulation (EU)_07_2026.pdf p.29; AI Act (Regulation (EU)_07_2026.pdf p.27; AI Act (Regulation (EU)_07_2026.pdf p.25; AI Act (Regulation (EU)_07_2026.pdf p.23,"I dati destinati all’addestramento, alla validazione e al test dei sistemi di IA ad alto rischio devono rispettare una serie di requisiti di governance e di gestione specifici, stabiliti dall’AI Act:
+
+1. **Pratiche di governance e gestione dei dati** – Devono essere applicate pratiche adeguate al fine d’uso del sistema, che includono:  
+   a) scelte di progettazione rilevanti;  
+   b) processi di raccolta e origine dei dati, compreso l’uso originale dei dati personali;  
+   c) operazioni di preparazione dei dati (annotazione, etichettatura, pulizia, aggiornamento, arricchimento, aggregazione);  
+   d) formulazione di ipotesi sui dati, in particolare su ciò che i dati dovrebbero misurare e rappresentare;  
+   e) valutazione della disponibilità, quantità e idoneità dei set di dati necessari;  
+   f) esame delle potenziali fonti di bias che potrebbero influenzare la sicurezza, i diritti fondamentali o causare discriminazioni;  
+   g) misure appropriate per individuare, prevenire e mitigare i bias identificati;  
+   h) identificazione di lacune o carenze nei dati che impedirebbero la conformità alla normativa e modalità di risoluzione di tali lacune.  
+
+   [AI Act p.23]
+
+2. **Caratteristiche dei dati** – I set di dati devono essere:  
+   a) rilevanti per lo scopo previsto;  
+   b) sufficientemente rappresentativi e, per quanto possibile, privi di errori e completi;  
+   c) dotati delle proprietà statistiche adeguate, in particolare riguardo alle persone o ai gruppi di persone per cui il sistema è destinato.  
+
+   [AI Act p.23]
+
+3. **Contestualizzazione** – I set di dati devono tenere conto, nella misura necessaria, delle caratteristiche specifiche del contesto geografico, culturale, comportamentale o funzionale in cui il sistema ad alto rischio è previsto per essere utilizzato.  
+
+   [AI Act p.23]
+
+In sintesi, i dati devono essere gestiti in modo sistematico, con particolare attenzione alla tracciabilità, alla qualità, alla riduzione dei bias e alla rappresentatività, per garantire che l’IA ad alto rischio sia sicura, accurata e conforme ai diritti fondamentali."
+Quali sono gli obblighi dei deployer di sistemi di IA ad alto rischio in materia di supervisione umana?,1,1.0,0,0,Assistant added obligations not present in the reference answer.,AI Act (Regulation (EU)_07_2026.pdf p.37; AI Act (Regulation (EU)_07_2026.pdf p.37; AI Act (Regulation (EU)_07_2026.pdf p.26; AI Act (Regulation (EU)_07_2026.pdf p.38; AI Act (Regulation (EU)_07_2026.pdf p.27,"I deployer di sistemi di IA ad alto rischio hanno i seguenti obblighi in materia di **supervisione umana**:
+
+1. **Assegnazione della supervisione**  
+   * Devono assegnare a persone naturali, con la competenza, la formazione e l’autorità necessarie, la supervisione del sistema di IA.  
+   * Tali persone devono anche ricevere il supporto necessario per svolgere tale compito.  
+   * (AI Act p.37)  
+
+2. **Conformità alle istruzioni per l’uso**  
+   * La supervisione deve garantire che il sistema sia usato in conformità con le istruzioni per l’uso fornite dal provider.  
+   * (AI Act p.37)  
+
+3. **Misure di supervisione adeguate**  
+   * Le misure devono essere **proporzionali** ai rischi, al livello di autonomia e al contesto di utilizzo del sistema.  
+   * Possono comprendere una o più delle seguenti tipologie di intervento:  
+     - Monitoraggio in tempo reale dell’operazione del sistema.  
+     - Capacità di intervenire, sospendere o fermare il sistema tramite un “stop button” o procedure analoghe.  
+     - Possibilità per l’utente di interpretare e contestare l’output del sistema, eventualmente ignorandolo o invertendolo.  
+   * (AI Act p.26, paragrafi 3‑4)  
+
+4. **Progettazione in favore della supervisione**  
+   * Il sistema di IA ad alto rischio deve essere progettato e sviluppato in modo da consentire un’efficace supervisione umana, con strumenti di interfaccia uomo‑macchina appropriati.  
+   * (AI Act p.27, paragrafi 1‑4)  
+
+5. **Obblighi supplementari**  
+   * In specifici casi (ad esempio, identificazioni di persone), può essere richiesto un verificatore separato da almeno due persone competenti (esclusi settori come la sicurezza e il controllo dei confini dove questa misura è considerata sproporzionata).  
+   * (AI Act p.27, punto 5)  
+
+Tali obblighi garantiscono che la supervisione umana sia un elemento chiave nella gestione dei rischi associati ai sistemi di IA ad alto rischio."
+What are the six fundamental principles governing the processing of personal data under Article 5 GDPR?,1,1.0,0,1,Assistant's answer contradicts the reference but its claim about the excerpt is supported.,GDPR (Regulation (EU) 2016).pdf p.6; GDPR (Regulation (EU) 2016).pdf p.15; GDPR (Regulation (EU) 2016).pdf p.11; GDPR (Regulation (EU) 2016).pdf p.8; GDPR (Regulation (EU) 2016).pdf p.14,"I don’t know. The only principle that appears in the supplied excerpt is the requirement that personal data be processed lawfully, fairly and transparently (Article 5(1)(a) – GDPR p.6)."
+What legal bases can make the processing of personal data lawful under Article 6 GDPR?,1,0.3333333333333333,0,1,"Missing contract, legal obligation, vital interests",GDPR (Regulation (EU) 2016).pdf p.15; GDPR (Regulation (EU) 2016).pdf p.6; GDPR (Regulation (EU) 2016).pdf p.8; GDPR (Regulation (EU) 2016).pdf p.11; GDPR (Regulation (EU) 2016).pdf p.8,"Legal bases that can render the processing of personal data lawful under Article 6 GDPR are:
+
+* **Consent** – processing may be lawful when it is based on the data subject’s consent (Article 6(1)(a)).  
+  [GDPR (Regulation (EU) 2016).pdf p.15]
+
+* **Public interest or official authority** – processing is lawful when it is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller (Article 6(1)(e)).  
+  [GDPR (Regulation (EU) 2016).pdf p.8]
+
+* **Legitimate interests** – processing is lawful when it is necessary for the purposes of the legitimate interests pursued by the controller or by a third party, except where such interests are overridden by the data subject’s fundamental rights (Article 6(1)(f)).  
+  [GDPR (Regulation (EU) 2016).pdf p.8]
+
+In addition, the legal basis must be provided by Union law or Member‑State law, which may further specify the conditions and limits of the processing.  
+[GDPR (Regulation (EU) 2016).pdf p.8]"
+Which categories of personal data receive special protection under Article 9 GDPR?,0,0.0,0,1,Answer does not match reference but is supported by context,AI Act (Regulation (EU)_07_2026.pdf p.12; GDPR (Regulation (EU) 2016).pdf p.33; AI Act (Regulation (EU)_07_2026.pdf p.12; GDPR (Regulation (EU) 2016).pdf p.21; GDPR (Regulation (EU) 2016).pdf p.8,"According to the excerpts you provided, Article 9 of the GDPR concerns “special categories of personal data,” but the specific categories (e.g., racial or ethnic origin, religious beliefs, health data, etc.) are not listed in the text. The excerpts also refer to Article 10, which covers personal data relating to criminal convictions and offences, as a separate category.  
+[GDPR (Regulation (EU) 2016).pdf p.21]  
+[GDPR (Regulation (EU) 2016).pdf p.33]"
+What information must a controller provide when collecting personal data directly from a data subject under Article 13 GDPR?,1,1.0,0,1,"Answer omits required details such as legitimate interests, recipients, transfers, and rights.",GDPR (Regulation (EU) 2016).pdf p.14; GDPR (Regulation (EU) 2016).pdf p.13; GDPR (Regulation (EU) 2016).pdf p.15; GDPR (Regulation (EU) 2016).pdf p.16; GDPR (Regulation (EU) 2016).pdf p.12,"Under Article 13 GDPR, when a controller collects personal data directly from a data subject, it must provide the following information at the time the data are obtained:
+
+- **(a)** the identity and contact details of the controller and, where applicable, of the controller’s representative;  
+- **(b)** the contact details of the data‑protection officer, where applicable;  
+- **(c)** the purposes of the processing for which the personal data are intended, as well as the legal basis for the processing.  
+
+[GDPR (Regulation (EU) 2016).pdf p.13]"

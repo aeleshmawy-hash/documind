@@ -1,8 +1,6 @@
 """
-Step 7: a simple web interface for the RAG assistant.
+A simple web interface for the RAG assistant.
 
-Run from the project folder:
-    streamlit run src/app.py
 """
 
 import streamlit as st
