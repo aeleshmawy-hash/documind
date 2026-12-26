@@ -1,5 +1,7 @@
 # DocuMind – Bilingual RAG Assistant for EU AI & Data Regulations
 
+**Live demo:** https://documind-eu-ai.streamlit.app/
+
 DocuMind answers questions about the **EU AI Act** and the **GDPR** in **English or Italian**, using only the text of the regulations, and cites the page of every fact. It says "I don't know" instead of guessing when the documents don't contain the answer.
 
 The project goes beyond a basic RAG demo. It includes an **evaluation pipeline** that measures retrieval and answer quality, and the system was improved step by step based on those measurements: **from 57% to 93% retrieval accuracy and from 50% to 93% correct answers.**
